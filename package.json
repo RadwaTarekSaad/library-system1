@@ -24,7 +24,11 @@
     "dev:watch": "tsc --noEmit --watch",
     "build": "tsc",
     "start": "node dist/main.js",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+     "test": "vitest",
+      "db:generate": "drizzle-kit generate",
+  "db:migrate": "drizzle-kit migrate",
+  "db:studio": "drizzle-kit studio"
   },
   "repository": {
     "type": "git",
@@ -49,6 +53,7 @@
     "drizzle-kit": "^1.0.0-rc.6",
     "ts-node": "^10.9.2",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }

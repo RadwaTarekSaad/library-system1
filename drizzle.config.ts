@@ -1,10 +1,11 @@
+/// <reference types="node" />
 import "dotenv/config";
 import { defineConfig } from "drizzle-kit";
 
 export default defineConfig({
   dialect: "postgresql",
-  schema: "./src/infrastructure/database/schema/*.schema.ts",
+  schema: "./src/modules/*/infrastructure/persistence/schemas/*.schema.ts",
   out: "./drizzle",
-  schemaFilter: ["users", "authors", "books", "borrowing"],
-  dbCredentials: { url: process.env.DATABASE_URL! },
+  schemaFilter: ["public"],
+  dbCredentials: { url:process.env.DATABASE_URL! },
 });
