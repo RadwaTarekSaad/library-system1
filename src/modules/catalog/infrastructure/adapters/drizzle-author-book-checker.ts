@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
-import { db } from "../../../../../shared/database/client.js";
-import { bookAuthors } from "../schemas/book-authors.schema.js";
-import type { AuthorBookChecker } from "../../../application/ports/author-book-checker.port.js";
+import { db } from "../../../../shared/database/client.js";
+import { bookAuthors } from "../persistence/schemas/book-authors.schema.js";
+import type { AuthorBookChecker } from "../../application/ports/author-book-checker.port.js";
 
 export class DrizzleAuthorBookChecker implements AuthorBookChecker {
   async hasBooks(authorId: string): Promise<boolean> {
