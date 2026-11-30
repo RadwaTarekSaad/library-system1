@@ -1,5 +1,22 @@
-node_modules
-dist
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Local backups
+backup/
+drizzle_clean_backup/
+
+# Temporary Drizzle migration output
+drizzle_clean/
+drizzle.clean.config.ts
+
+# Accidental generated migration (not the applied migration)
+drizzle/20261130174954_hot_quasimodo/
